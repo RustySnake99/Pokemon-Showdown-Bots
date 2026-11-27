@@ -27,57 +27,6 @@ Pokémon battles involve numerous decisions, from choosing the most effective mo
 
 This project explores how such decisions can be automated using Python.
 
-Currently, the repository features two approaches:
-
-| Bot | Strategy | Decision Making |
-|:---|:---|:---|
-| `basic_bot.py` | Power-based | Selects the move with the highest base power |
-| `heuristic_bot.py` | Heuristic-based | Evaluates move effectiveness and considers switching |
-
-Both bots are designed to challenge other players in **Generation 9 Random Battles** on Pokémon Showdown.
-
-## 🤖 Available Bots
-
-### 1. Basic Bot
-
-**File:** `basic_bot.py`
-
-The Basic Bot implements a straightforward move-selection strategy.
-
-It evaluates all currently available moves and selects the one with the highest base power.
-
-**Features:**
-- Prioritizes moves with higher base power.
-- Automatically selects a random move when no regular moves are available.
-- Challenges a specified Pokémon Showdown username.
-- Uses asynchronous execution through Python's `asyncio`.
-
-**Decision Logic:**
-
-1. Retrieve all available moves.
-2. Find the move with the highest base power.
-3. Select that move.
-4. If no moves are available, choose a random move.
-
-This bot serves as a simple baseline for experimenting with more sophisticated battle strategies.
-
-### 2. Heuristic Bot
-
-**File:** `heuristic_bot.py`
-
-The Heuristic Bot introduces a more advanced decision-making approach.
-
-Instead of considering only raw move power, it assigns scores to moves using multiple battle-related factors.
-
-**Features:**
-- Evaluates moves using base power.
-- Considers type effectiveness against the opponent.
-- Accounts for move accuracy.
-- Incorporates Same-Type Attack Bonus (STAB).
-- Evaluates defensive type matchups.
-- Considers switching Pokémon when the current position is unfavorable.
-- Falls back to random move selection when necessary.
-
 **Move Evaluation**
 
 Each move receives a score based on the following factors:
